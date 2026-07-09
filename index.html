@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analisis Rekod Cetakan</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Dashboard Analisis Rekod Cetakan</h1>
+            <p>Penilaian prestasi cetakan berdasarkan data langsung</p>
+        </header>
+
+        <!-- KPI Cards -->
+        <div class="kpi-grid">
+            <div class="card kpi-card">
+                <h3>Jumlah Nilai (RM)</h3>
+                <p id="total-revenue" class="kpi-value loading">Kira...</p>
+            </div>
+            <div class="card kpi-card">
+                <h3>Jumlah Kuantiti Cetakan</h3>
+                <p id="total-quantity" class="kpi-value loading">Kira...</p>
+            </div>
+            <div class="card kpi-card">
+                <h3>Klien Paling Aktif</h3>
+                <p id="top-client" class="kpi-value loading">Kira...</p>
+            </div>
+            <div class="card kpi-card">
+                <h3>Kategori Popular</h3>
+                <p id="top-category" class="kpi-value loading">Kira...</p>
+            </div>
+        </div>
+
+        <!-- Charts -->
+        <div class="charts-grid">
+            <div class="card chart-container">
+                <h2>Prestasi Jualan (Bulan Semasa)</h2>
+                <canvas id="monthlyChart"></canvas>
+            </div>
+            
+            <div class="card chart-container">
+                <h2>Pecahan Kategori Buku</h2>
+                <canvas id="categoryChart"></canvas>
+            </div>
+
+            <div class="card chart-container full-width">
+                <h2>Pendapatan Mengikut Klien (RM)</h2>
+                <canvas id="clientChart"></canvas>
+            </div>
+        </div>
+
+        <div class="card table-container">
+            <h2>Rekod Terkini</h2>
+            <div class="table-responsive">
+                <table id="dataTable">
+                    <thead>
+                        <tr>
+                            <th>Tarikh</th>
+                            <th>Klien</th>
+                            <th>Detail</th>
+                            <th>Kategori</th>
+                            <th>Kuantiti</th>
+                            <th>Jumlah (RM)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Rows populated via JS -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
